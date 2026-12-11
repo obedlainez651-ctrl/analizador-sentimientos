@@ -13,7 +13,7 @@ Aplicación web desarrollada en Python con Streamlit que analiza reseñas o come
 ## Capturas de pantalla
 
 ### Métricas de evaluación en Google Colab
-![Métricas de evaluación en Colab]([Ruta o enlace de tu captura de Colab, ej. captura_colab.png])
+![Métricas de evaluación en Colab](captura_colab.png)
 
 ### Clasificador funcionando en Streamlit
-![Clasificador en Streamlit]([Ruta o enlace de tu captura de Streamlit, ej. captura_streamlit.png])
+![Clasificador en Streamlit](captura_streamlit.png)
