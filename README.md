@@ -1,14 +1,14 @@
 # Analizador de Sentimientos (NLP)
 
-**Estudiante:** [Erick obec Lainez]
+**Estudiante:** Erick obec Lainez
 
 ## Descripción del servicio
 Aplicación web desarrollada en Python con Streamlit que analiza reseñas o comentarios de clientes y clasifica su sentimiento en **Positivo**, **Neutral** o **Negativo**, mostrando además el porcentaje de confianza del modelo entrenado con Scikit-Learn (`TfidfVectorizer` + `LogisticRegression`).
 
 ## Enlaces obligatorios
 * **Dataset en Kaggle:** https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
-* **Notebook en Google Colab:** [Pega aquí el enlace de tu cuaderno con permiso de lectura]
-* **Aplicación en Streamlit:** [Pega aquí la URL pública de Streamlit cuando esté desplegada]
+* **Notebook en Google Colab:** https://colab.research.google.com/drive/1AIk4uB_SBmM4BPVH-3yt0p-NPzv6Dzsp#scrollTo=DPwQr0fMPT91
+* **Aplicación en Streamlit:** https://grnden9fxw2cayeg6cj9dw.streamlit.app
 
 ## Capturas de pantalla
 
